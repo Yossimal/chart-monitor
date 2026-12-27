@@ -73,3 +73,5 @@ nav:
     - SQL Layer: internals/sql-layer.md
     - Dashboard Rendering: internals/dashboard-rendering.md
     - End-to-End Data Flow: internals/data-flow-end-to-end.md
+  - API:
+    - REST Reference: api/reference.md
